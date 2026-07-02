@@ -1,0 +1,58 @@
+{
+  "tenant_id": "tenant_demo_001",
+  "date_range": "last_7_days",
+  "platforms": {
+    "google": [
+      {
+        "campaign_id": "g-101",
+        "name": "Seller Leads Phoenix",
+        "status": "ACTIVE",
+        "daily_budget_usd": 150,
+        "spend_usd": 1240.25,
+        "leads": 26,
+        "clicks": 512,
+        "impressions": 19840,
+        "ctr_percent": 2.58,
+        "cpl_usd": 47.7
+      },
+      {
+        "campaign_id": "g-102",
+        "name": "Cash Offer Intent",
+        "status": "ACTIVE",
+        "daily_budget_usd": 110,
+        "spend_usd": 980.0,
+        "leads": 14,
+        "clicks": 396,
+        "impressions": 15220,
+        "ctr_percent": 2.6,
+        "cpl_usd": 70.0
+      }
+    ],
+    "meta": [
+      {
+        "campaign_id": "m-201",
+        "name": "Distressed Homeowners AZ",
+        "status": "ACTIVE",
+        "daily_budget_usd": 95,
+        "spend_usd": 860.1,
+        "leads": 19,
+        "clicks": 474,
+        "impressions": 22890,
+        "ctr_percent": 2.07,
+        "cpl_usd": 45.27
+      },
+      {
+        "campaign_id": "m-202",
+        "name": "Seller Retargeting",
+        "status": "PAUSED",
+        "daily_budget_usd": 65,
+        "spend_usd": 512.4,
+        "leads": 8,
+        "clicks": 231,
+        "impressions": 11800,
+        "ctr_percent": 1.96,
+        "cpl_usd": 64.05
+      }
+    ]
+  }
+}

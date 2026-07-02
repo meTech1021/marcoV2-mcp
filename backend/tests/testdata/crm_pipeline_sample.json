@@ -1,0 +1,32 @@
+{
+  "tenant_id": "tenant_demo_001",
+  "crm": "resimpli",
+  "snapshot_at": "2026-06-23T15:00:00Z",
+  "stages": [
+    {
+      "stage": "New",
+      "count": 132,
+      "estimated_value_usd": 396000
+    },
+    {
+      "stage": "Qualified",
+      "count": 74,
+      "estimated_value_usd": 370000
+    },
+    {
+      "stage": "Offer Sent",
+      "count": 21,
+      "estimated_value_usd": 189000
+    },
+    {
+      "stage": "Under Contract",
+      "count": 9,
+      "estimated_value_usd": 162000
+    }
+  ],
+  "conversion_rates": {
+    "new_to_qualified": 0.56,
+    "qualified_to_offer_sent": 0.28,
+    "offer_sent_to_under_contract": 0.43
+  }
+}

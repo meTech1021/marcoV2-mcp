@@ -1,0 +1,22 @@
+{
+  "rows": [
+    {
+      "name": "Phoenix",
+      "spend": 980.0,
+      "leads": 21,
+      "cpl": 46.67
+    },
+    {
+      "name": "Mesa",
+      "spend": 510.0,
+      "leads": 9,
+      "cpl": 56.67
+    },
+    {
+      "name": "Scottsdale",
+      "spend": 420.0,
+      "leads": 6,
+      "cpl": 70.0
+    }
+  ]
+}

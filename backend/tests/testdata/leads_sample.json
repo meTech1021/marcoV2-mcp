@@ -1,0 +1,38 @@
+[
+  {
+    "lead_id": "lead-7f0a91d2",
+    "first_name": "Jordan",
+    "last_name": "Reed",
+    "phone": "+1-602-555-1010",
+    "email": "jordan.reed@example.com",
+    "city": "Phoenix",
+    "state": "AZ",
+    "status": "Qualified",
+    "source": "google_ads",
+    "estimated_value_usd": 42000
+  },
+  {
+    "lead_id": "lead-c03bd3f9",
+    "first_name": "Taylor",
+    "last_name": "Brooks",
+    "phone": "+1-480-555-0198",
+    "email": "taylor.brooks@example.com",
+    "city": "Mesa",
+    "state": "AZ",
+    "status": "New",
+    "source": "meta_ads",
+    "estimated_value_usd": 36000
+  },
+  {
+    "lead_id": "lead-33bc9c15",
+    "first_name": "Alex",
+    "last_name": "Morgan",
+    "phone": "+1-623-555-0144",
+    "email": "alex.morgan@example.com",
+    "city": "Glendale",
+    "state": "AZ",
+    "status": "Offer Sent",
+    "source": "propstream",
+    "estimated_value_usd": 51000
+  }
+]
